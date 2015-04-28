@@ -2,14 +2,14 @@ In kraidGUI you only have to specify the GUI by creating widgets and adjusting t
 
 A list of all widgets already implemented can be found here: [[Widgets]]
 
+Every widget is derived from the Base Widget and therefore can have any properties it has. Make sure to have a look at it!
+
 An explanation of the implemented layouters can be found here: [[Layouts]]
 
 An example file for creating widgets and doing pretty much every thing else you can do with kraidGUI up until now can be found here: [main.lua](https://github.com/pfirsich/kraidGUI/blob/master/main.lua)
 
 ### Creating Widgets
-To create a widget, you call it's constructor and pass a table with a number of keys, imitating named arguments. Properties any widget can have include:
-* parent
-* ..
+To create a widget, you call it's constructor and pass a table with a number of keys, imitating named arguments. 
 Please note that the order of setting these parameters (and calling their setters) can not be known beforehand easily, so any dependencies have to be resolved, by setting these parameters after construction using **Widget:setParam(name, value)**.
 For example setting the onCollapse callback and the collapsed property is bound for desaster, since you can never be fully sure what happens. 
 
