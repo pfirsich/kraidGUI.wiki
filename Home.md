@@ -6,7 +6,11 @@
 
 ## Expanding/Hacking
 [[Introduction to expanding or modifying kraidGUI]]
+
 [[How to add a new widget]]
+
 [[How to add a new theme]]
+
 [[Backends]]
+
 [[The "internal" submodule]]
