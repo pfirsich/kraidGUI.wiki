@@ -1,4 +1,4 @@
-Every function/class in gui.internal is meant for being used solely inside GUI code. Most if it is helpers specific or particularly useful to kraidGUI.
+Every function/class in gui.internal is meant for being used solely inside GUI code. Most of it is helpers specific or particularly useful to kraidGUI.
 
 ## General
 #### gui.internal.addTableKeys(to, from)
