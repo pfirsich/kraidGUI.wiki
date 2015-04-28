@@ -9,7 +9,7 @@
 
 [[How to add a new widget]]
 
-[[How to add a new theme]]
+[[How to add a theme]]
 
 [[Backends]]
 
