@@ -12,14 +12,14 @@
 * *virtual* - This is the counterpart to *enabled*. *virtual* widgets will not be drawn, but updated and receive and pass events as usual.
 * *breakout* - Breakout widgets will always be drawn after all other non-breakout children (i.e. be on top) and do not limit their drawable canvas to their dimensions.
 * *parent*
-* *children* - An array table of children. *Do not set this property yourself.* Rather set the parent (using setParam of course) of the children.
-* *type* - This holds the widgets type and is always equal to the class's name. *Do not set this property yourself.*
+* *children* - An array table of children. **Do not set this property yourself.** Rather set the parent (using setParam of course) of the children.
+* *type* - This holds the widgets type and is always equal to the class's name. **Do not set this property yourself.**
 * *position* - *= {x, y}*
 * *width*
 * *height*
-* *hovered* - This holds the widget (if it is a child) that is currently hovered by the mouse. This is updated by *Base:pickHovered*. *Do not set this property yourself.*
-* *focused* - This holds the widget (if it is a child) that is currently focused (the last one being clicked on). *Do not set this property yourself.*
-* *clicked* - This is true if the widget is currently being clicked. *Do not set this property yourself.*
+* *hovered* - This holds the widget (if it is a child) that is currently hovered by the mouse. This is updated by *Base:pickHovered*. **Do not set this property yourself.**
+* *focused* - This holds the widget (if it is a child) that is currently focused (the last one being clicked on). **Do not set this property yourself.**
+* *clicked* - This is true if the widget is currently being clicked. **Do not set this property yourself.**
 * *theme* - This theme can be set using *gui.getTheme(name)*.
 
 #### Methods
