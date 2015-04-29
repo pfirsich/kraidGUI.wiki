@@ -4,7 +4,7 @@
 
 ## Classes
 ### Base
-**Every widget is derived from Base and therefore has every property and function base.** Make sure to have a look at it!
+**Every widget is derived from Base and therefore has every property and function base haas.** Make sure to have a look at it!
 
 #### Properties
 * *visible* - This is the general on/off-switch for the widget. A not visibile widget will neither be updated nor drawn, just like it's children.
